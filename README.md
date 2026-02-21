@@ -1,6 +1,5 @@
 # 🛡️ PhishGuard – Email Spam & Phishing Detection System
-
-**Developer:** Kavin R (23BIT040) — ML Engineer | Atchaya A (23BIT005) — Deployment Engineer  
+ 
 **Stack:** Python · Scikit-learn · TF-IDF · Linear SVM · Flask · HTML/CSS/JS
 
 ---
